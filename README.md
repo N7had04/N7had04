@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I'm Nihad
 
-<!--
-**N7had04/N7had04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Android Developer focused on building modern, scalable Android apps using
+Kotlin for both XML and Compose layouts.
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+- Kotlin, Coroutines, Flow, LiveData
+- Jetpack Compose, Material 3, XML
+- MVVM / MVI, Clean Architecture
+- Room, DataStore
+- Retrofit, Ktor
+- Hilt / Koin
+- Git, GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/nihadakhundzada04/
